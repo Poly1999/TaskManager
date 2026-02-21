@@ -19,6 +19,7 @@ export default defineConfig([
         rules: {
             'no-console': 'off',
             'prettier/prettier': 'error',
+            'no-unused-vars': 'warn',
         },
     },
 ]);
